@@ -1,0 +1,18 @@
+{
+  "experiment": "obs",
+  "obs": "TimeToCollision",
+  "action": "DiscreteMeta",
+  "algo": "DQN",
+  "seed": 0,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "overrides": [],
+  "name": "TimeToCollision-DiscreteMeta-DQN-s0",
+  "train_time": 722.5757929699903,
+  "collision_rate": 0.32,
+  "seconds": 25.46,
+  "mean_speed": 28.820370025495595,
+  "distance": 740.2980838868928,
+  "ep_return": 23.84564810424243,
+  "return_1hz": 23.84564810424243
+}

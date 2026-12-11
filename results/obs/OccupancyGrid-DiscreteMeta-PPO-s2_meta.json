@@ -1,0 +1,18 @@
+{
+  "experiment": "obs",
+  "obs": "OccupancyGrid",
+  "action": "DiscreteMeta",
+  "algo": "PPO",
+  "seed": 2,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "overrides": [],
+  "name": "OccupancyGrid-DiscreteMeta-PPO-s2",
+  "train_time": 665.5267684950086,
+  "collision_rate": 0.64,
+  "seconds": 20.82,
+  "mean_speed": 28.37750033038399,
+  "distance": 599.1203104804823,
+  "ep_return": 19.461003449437452,
+  "return_1hz": 19.461003449437452
+}

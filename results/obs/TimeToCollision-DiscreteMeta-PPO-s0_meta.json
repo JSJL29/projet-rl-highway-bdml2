@@ -1,0 +1,18 @@
+{
+  "experiment": "obs",
+  "obs": "TimeToCollision",
+  "action": "DiscreteMeta",
+  "algo": "PPO",
+  "seed": 0,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "overrides": [],
+  "name": "TimeToCollision-DiscreteMeta-PPO-s0",
+  "train_time": 614.5054883309931,
+  "collision_rate": 0.32,
+  "seconds": 25.82,
+  "mean_speed": 27.777021335543097,
+  "distance": 721.912855995553,
+  "ep_return": 23.836888882764768,
+  "return_1hz": 23.836888882764768
+}

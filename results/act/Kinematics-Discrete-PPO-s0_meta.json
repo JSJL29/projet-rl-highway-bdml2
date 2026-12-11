@@ -1,0 +1,18 @@
+{
+  "experiment": "act",
+  "obs": "Kinematics",
+  "action": "Discrete",
+  "algo": "PPO",
+  "seed": 0,
+  "timesteps": 100000,
+  "policy_frequency": 5,
+  "overrides": [],
+  "name": "Kinematics-Discrete-PPO-s0",
+  "train_time": 1485.528951049986,
+  "collision_rate": 0.06,
+  "seconds": 29.971999999999998,
+  "mean_speed": 20.23369266617611,
+  "distance": 606.44,
+  "ep_return": 112.45840720863762,
+  "return_1hz": 22.49168144172752
+}

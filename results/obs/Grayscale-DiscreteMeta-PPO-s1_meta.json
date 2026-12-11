@@ -1,0 +1,17 @@
+{
+  "experiment": "obs",
+  "obs": "Grayscale",
+  "action": "DiscreteMeta",
+  "algo": "PPO",
+  "seed": 1,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "name": "Grayscale-DiscreteMeta-PPO-s1",
+  "train_time": 2406.0538686640066,
+  "collision_rate": 0.42,
+  "seconds": 21.84,
+  "mean_speed": 23.19199394790206,
+  "distance": 487.56974242141473,
+  "ep_return": 16.5034306802236,
+  "return_1hz": 16.5034306802236
+}

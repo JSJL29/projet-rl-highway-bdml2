@@ -1,0 +1,18 @@
+{
+  "experiment": "obs",
+  "obs": "Kinematics",
+  "action": "DiscreteMeta",
+  "algo": "DQN",
+  "seed": 2,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "overrides": [],
+  "name": "Kinematics-DiscreteMeta-DQN-s2",
+  "train_time": 779.1979587399983,
+  "collision_rate": 0.58,
+  "seconds": 21.6,
+  "mean_speed": 26.596133068261132,
+  "distance": 571.4116830769244,
+  "ep_return": 18.73709090063081,
+  "return_1hz": 18.73709090063081
+}

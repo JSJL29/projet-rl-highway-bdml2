@@ -1,0 +1,18 @@
+{
+  "experiment": "act",
+  "obs": "Kinematics",
+  "action": "Continuous",
+  "algo": "PPO",
+  "seed": 2,
+  "timesteps": 100000,
+  "policy_frequency": 5,
+  "overrides": [],
+  "name": "Kinematics-Continuous-PPO-s2",
+  "train_time": 1318.3806651629857,
+  "collision_rate": 0.02,
+  "seconds": 30.2,
+  "mean_speed": 18.658922900247696,
+  "distance": 563.4994715874805,
+  "ep_return": 123.11520978829171,
+  "return_1hz": 24.623041957658337
+}

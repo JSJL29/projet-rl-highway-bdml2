@@ -1,0 +1,17 @@
+{
+  "experiment": "act",
+  "obs": "Kinematics",
+  "action": "Continuous",
+  "algo": "SAC",
+  "seed": 0,
+  "timesteps": 100000,
+  "policy_frequency": 5,
+  "name": "Kinematics-Continuous-SAC-s0",
+  "train_time": 9958.094088936006,
+  "collision_rate": 0.1,
+  "seconds": 28.896,
+  "mean_speed": 24.055262268548134,
+  "distance": 690.9140732627868,
+  "ep_return": 119.80901427584811,
+  "return_1hz": 23.961802855169623
+}

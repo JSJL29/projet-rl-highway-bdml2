@@ -1,0 +1,23 @@
+{
+  "experiment": "hp",
+  "obs": "Kinematics",
+  "action": "DiscreteMeta",
+  "algo": "DQN",
+  "seed": 2,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "overrides": [
+    [
+      "gamma",
+      0.6
+    ]
+  ],
+  "name": "Kinematics-DiscreteMeta-DQN-gamma0.6-s2",
+  "train_time": 842.5974814670044,
+  "collision_rate": 0.66,
+  "seconds": 21.32,
+  "mean_speed": 28.45348057163932,
+  "distance": 611.6799789923989,
+  "ep_return": 19.66144138764166,
+  "return_1hz": 19.66144138764166
+}

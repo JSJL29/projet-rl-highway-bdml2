@@ -1,0 +1,18 @@
+{
+  "experiment": "obs",
+  "obs": "OccupancyGrid",
+  "action": "DiscreteMeta",
+  "algo": "DQN",
+  "seed": 2,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "overrides": [],
+  "name": "OccupancyGrid-DiscreteMeta-DQN-s2",
+  "train_time": 801.2104304060049,
+  "collision_rate": 0.42,
+  "seconds": 23.64,
+  "mean_speed": 28.36670647243521,
+  "distance": 678.0421566459793,
+  "ep_return": 21.561159528181843,
+  "return_1hz": 21.561159528181843
+}

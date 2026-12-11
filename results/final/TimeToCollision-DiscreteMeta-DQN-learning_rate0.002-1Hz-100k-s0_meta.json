@@ -1,0 +1,29 @@
+{
+  "experiment": "final",
+  "obs": "TimeToCollision",
+  "action": "DiscreteMeta",
+  "algo": "DQN",
+  "seed": 0,
+  "timesteps": 100000,
+  "policy_frequency": 1,
+  "overrides": [
+    [
+      "learning_rate",
+      0.002
+    ]
+  ],
+  "name": "TimeToCollision-DiscreteMeta-DQN-learning_rate0.002-1Hz-100k-s0",
+  "train_time": 3531.541379862989,
+  "collision_rate": 0.38,
+  "seconds": 24.44,
+  "mean_speed": 28.609849399624323,
+  "distance": 710.6921829041529,
+  "ep_return": 22.801460546943634,
+  "return_1hz": 22.801460546943634,
+  "val_collision_rate": 0.44,
+  "val_seconds": 23.32,
+  "val_mean_speed": 28.697927608106326,
+  "val_distance": 677.92349985094,
+  "val_ep_return": 21.75548199916495,
+  "val_return_1hz": 21.75548199916495
+}

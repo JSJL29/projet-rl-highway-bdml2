@@ -1,0 +1,17 @@
+{
+  "experiment": "obs",
+  "obs": "Grayscale",
+  "action": "DiscreteMeta",
+  "algo": "DQN",
+  "seed": 0,
+  "timesteps": 20000,
+  "policy_frequency": 1,
+  "name": "Grayscale-DiscreteMeta-DQN-s0",
+  "train_time": 6841.164470219999,
+  "collision_rate": 0.34,
+  "seconds": 23.82,
+  "mean_speed": 24.177373190656272,
+  "distance": 573.5273818787869,
+  "ep_return": 19.10661162262642,
+  "return_1hz": 19.10661162262642
+}
